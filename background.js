@@ -28,7 +28,7 @@ chrome.action.onClicked.addListener(async (tab) => {
       files: ['content.js'],
     });
   } catch (err) {
-    console.warn('Failed to inject CVS coupon clipper:', err);
+    console.warn('Failed to inject ExtraClip for CVS Coupons:', err);
     await setErrorBadge();
   }
 });

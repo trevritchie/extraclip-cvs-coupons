@@ -996,7 +996,7 @@
 
     const title = document.createElement('span');
     title.className = 'title';
-    title.textContent = 'Clip All CVS Coupons';
+    title.textContent = 'ExtraClip for CVS Coupons';
 
     titleWrap.appendChild(dot);
     titleWrap.appendChild(title);
@@ -1215,7 +1215,7 @@
       const report = buildBenchmarkReport(tone, statusText);
       window.__cvsCouponClipperLastReport = report;
       try {
-        console.info('[Clip All CVS Coupons] Run benchmark:', report);
+        console.info('[ExtraClip for CVS Coupons] Run benchmark:', report);
       } catch {
         // Ignore console errors
       }

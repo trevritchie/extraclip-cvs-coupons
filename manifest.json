@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Clip All CVS Coupons",
+  "name": "ExtraClip for CVS Coupons",
   "version": "1.0.0",
   "description": "Click once to clip all unclipped CVS ExtraCare 'Send to card' coupons.",
   "permissions": [
@@ -8,7 +8,7 @@
     "scripting"
   ],
   "action": {
-    "default_title": "Clip All CVS Coupons",
+    "default_title": "ExtraClip for CVS Coupons",
     "default_icon": {
       "16": "icons/icon-16.png",
       "48": "icons/icon-48.png",
