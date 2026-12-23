@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# Extension packaging artifacts
+*.crx
+*.pem
+*.zip
+
+# Logs and dependencies
+*.log
+node_modules/
